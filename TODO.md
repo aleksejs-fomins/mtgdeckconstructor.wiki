@@ -15,6 +15,16 @@ Core Functionality
 Core UI Functionality
 * Display query as QTable. Allow switch columns on/off. Display mana cost as images. Store preferences in a file
 * Display card image on click in side panel
-* 
+* Multiselect -> Right Click
+    - Update from Scryfall
+    - Add to current deck
 
 Deck UI Functionality
+* Deck list by parsing deck directory. Load deck on click. Disable if deck has unsaved edits.
+* Multiple categories (Deck/Sideboard/Commander/Companion/Ideas... e.g. as ComboBox)
+* Multiselect - react
+    - delete
+    - move to - category
+* Sorting: CMC/Card Type. Produce columns for each category accordingly
+* Deck statistics
+* Proxy printer - 
