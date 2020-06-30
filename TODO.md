@@ -9,4 +9,9 @@ Core Functionality
 * Store all query results into local h5 file; Update existing
 * Function: dictionary -> Mimic GET query onto Local
 * Function: Card name list -> update all cards from Scryfall onto Local
+* Function: Deck -> save to json file
+* Function: Deck filename -> load from json file
+
+UI Functionality
+* Display query as QTable. Allow switch columns on/off. Store preferences in a file
 * 
