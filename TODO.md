@@ -3,7 +3,7 @@ Representation:
 * Decks are dictionaries with pre-defined fields. Store in JSON
 
 Core Functionality
-* Function: dictionary -> GET query for Scryfall
+* Function: dictionary -> GET query for Scryfall. Provide cap nCards parameter. Return None if cap exceeded. Set loop to extract all cards in a query. If Scryfall only provides 100 cards per query, use follow-up link for next query, then merge
 * Function: Card name -> Unique GET query for Scryfall. Hardcode that only one card is returned
 * Function: Card name -> GET image from Scryfall.
 * Store all query results into local h5 file; Update existing
@@ -12,6 +12,9 @@ Core Functionality
 * Function: Deck -> save to json file
 * Function: Deck filename -> load from json file
 
-UI Functionality
-* Display query as QTable. Allow switch columns on/off. Store preferences in a file
+Core UI Functionality
+* Display query as QTable. Allow switch columns on/off. Display mana cost as images. Store preferences in a file
+* Display card image on click in side panel
 * 
+
+Deck UI Functionality
